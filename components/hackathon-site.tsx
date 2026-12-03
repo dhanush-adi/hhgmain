@@ -73,7 +73,7 @@ const partners: Partner[] = [
 ]
 
 const people = [
-  { name: 'Davin Dong', role: 'Judge', company: 'Founder of Cookiy Labs', initials: 'DD', image: '/Davin Dong .jpeg' },
+  { name: 'Davin (Youchao) Dong', role: 'Judge', company: 'Founder & CEO of Cookiy AI. Led six consumer products past 100M monthly users at Instagram, Tencent and TikTok.', initials: 'DD', image: '/Davin Dong .jpeg' },
   { name: 'Daavya Vaishnav', role: 'Speaker', company: 'Marketing India - Cake Wallet', url: 'https://x.com/Daavya_vaishnav', initials: 'D', image: '/Daavya.png' },
   { name: 'Rohan Kochhar', role: 'Speaker', company: 'India Growth - Wispr Flow', initials: 'RK', image: '/Rohan.png' },
   { name: 'Devanshu', role: 'Speaker', company: 'Devrel - Tiger graph', url: 'https://x.com/devanshucodes', initials: 'D', image: '/Devanshu.png' },
@@ -108,10 +108,10 @@ function Navbar() {
     <div className="container nav-inner">
       <Brand />
       <nav className="desktop-nav" aria-label="Main navigation">{navItems.map(([label, id]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
-      <a className="nav-apply" href={APPLICATION_URL}>Apply <ArrowUpRight aria-hidden="true" /></a>
+      <a className="nav-apply" href={APPLICATION_URL}>Go to Devfolio <ArrowUpRight aria-hidden="true" /></a>
       <button className="mobile-toggle" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
     </div>
-    {open && <nav className="mobile-nav" aria-label="Mobile navigation">{navItems.map(([label, id]) => <a key={id} href={`#${id}`} onClick={() => setOpen(false)}>{label}</a>)}<a href={APPLICATION_URL} className="mobile-nav-apply" onClick={() => setOpen(false)}>Apply <ArrowUpRight /></a></nav>}
+    {open && <nav className="mobile-nav" aria-label="Mobile navigation">{navItems.map(([label, id]) => <a key={id} href={`#${id}`} onClick={() => setOpen(false)}>{label}</a>)}<a href={APPLICATION_URL} className="mobile-nav-apply" onClick={() => setOpen(false)}>Go to Devfolio <ArrowUpRight /></a></nav>}
   </header>
 }
 
@@ -123,7 +123,7 @@ function Hero() {
       <SectionLabel dark>Hacker House Goa 2026 / Goa, India</SectionLabel>
       <h1>Hacker<br /><em>House Goa</em></h1>
       <p className="hero-copy">Four days in Goa for people who build. Work on meaningful technical challenges, collaborate with fellow builders, and turn ideas into working projects.</p>
-      <div className="hero-actions"><a className="button button-pink" href={APPLICATION_URL}>Apply <ArrowUpRight /></a><a className="text-link light" href="#about">Discover the house <ArrowDown /></a></div>
+      <div className="hero-actions"><a className="button button-pink" href={APPLICATION_URL}>Go to Devfolio <ArrowUpRight /></a><a className="text-link light" href="#about">Discover the house <ArrowDown /></a></div>
       <div className="hero-meta"><span><b>Dates</b> 28–31 October 2026</span><span><b>Location</b> Goa, India</span><span><b>Format</b> In person</span></div>
     </div>
     <div className="hero-side-note">scroll to explore <ArrowDown /></div>
